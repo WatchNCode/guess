@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لعبة خمن الرقم</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <header>
+      <h1>خمن الرقم السري!</h1>
+      <p class="between">(من 1 إلى 20)</p>
+      <div class="number">?</div>
+    </header>
+
+    <main>
+      <section class="right">
+        <input type="number" class="guess" />
+        <button class="btn check">تحقق!</button>
+      </section>
+
+      <section class="left">
+        <p class="message">ابدا التخمين... </p>
+        <p class="label-score"> الرصيد: <span class="score">20</span></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

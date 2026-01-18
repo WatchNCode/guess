@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  color: #eee;
+  background-color: #222; /* لون الخلفية */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+header {
+  height: 35vh;
+  border-bottom: 7px solid #eee;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-top: 20px;
+}
+
+/* مربع الرقم السري */
+.number {
+  background: #eee;
+  color: #222;
+  font-size: 4rem;
+  width: 12rem;
+  padding: 2rem 0;
+  text-align: center;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 50%);
+  border-radius: 10px;
+}
+
+main {
+  height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 80%;
+  margin-top: 40px;
+}
+
+.guess {
+  background: none;
+  border: 4px solid #eee;
+  font-family: inherit;
+  color: inherit;
+  font-size: 4rem;
+  padding: 1rem;
+  width: 20rem;
+  text-align: center;
+  display: block;
+  margin-bottom: 2rem;
+  -webkit-appearance: textfield;
+  -moz-appearance: textfield;
+  -ms-appearance: textfield;
+  appearance: textfield;
+}
+
+.btn {
+  border: none;
+  background-color: #eee;
+  color: #222;
+  font-size: 2rem;
+  padding: 1rem 3rem;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #ccc;
+}
+
+.message {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.label-score {
+  font-size: 1.5rem;
+}
